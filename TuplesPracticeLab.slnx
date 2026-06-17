@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TuplesPracticeLab.Tests/TuplesPracticeLab.Tests.csproj" />
+  <Project Path="TuplesPracticeLab/TuplesPracticeLab.csproj" />
+</Solution>
